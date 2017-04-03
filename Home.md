@@ -13,3 +13,7 @@ you can use coomand below to run : `node Yield.js` from `yield/Yield.js`
 # websokcet
 * For server you just run `websocketserver.js` 
 * For client you can run it after build it like graphql client using react-native start then react-native run-android 
+
+
+# Licensi
+**MIT**
