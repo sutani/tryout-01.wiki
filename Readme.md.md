@@ -3,11 +3,14 @@
 To run this program, go to yield directory and run `node generator.js [path] [file_extension]`. Example `node Yield.js ~/Documents js`
 
 ### GraphQL
+![graphql](https://github.com/sutani/tryout-01/blob/master/Screenshot%20from%202017-04-05%2011:48:57.png)
 ### How to run
 **Server** 
 * Go to graphql directory
 * If you just clone this repository, you have to install all dependencies using `yarn install` or `npm install`
 * Run the server by executing `node server.js` 
+* Example
+* ![run node js](https://github.com/sutani/tryout-01/blob/master/Screenshot%20from%202017-04-05%2011:25:32.png)
 
 **React Native Client**
 * Go to react native graph ql directory using `cd graphql/graphql_client`
