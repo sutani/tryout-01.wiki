@@ -48,6 +48,7 @@ app.listen(4000);
 console.log('Runing a graphql API Server in localhost:4000/graphql');
 ```
 ### WebSocket
+![websocket](https://github.com/sutani/tryout-01/blob/master/Screenshot%20from%202017-04-03%2015:26:37.png)
 ### How to run
 ***Server***
 * Go to websocket directory
